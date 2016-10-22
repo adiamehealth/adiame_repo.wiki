@@ -1,0 +1,1 @@
+© 2016 Adiame Inc.
